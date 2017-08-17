@@ -4,7 +4,7 @@
 
 When [SchoDotCom](https://github.com/stoyandimov/SchoDotCom) is initially cloned, the web application project (WebUI) doesn't contain a `Web.config` file. The `Web.config` file will be automatically generated every time the application is built. The content used to generate the `Web.config` file resides in two files: `Web.Base.config` and `Web.Debug.config[.dist]`.
 
-* `Web.Base.config` contains the default configuration required to run in a debugging mode. However, this configuration file does not include actual values specific to the different environments (like connection strings or GitHub authentication tokens, etc.) To provide these values the developer must create a `Web.Debug.config` file and use [web.config transformation file syntax] (https://msdn.microsoft.com/en-us/library/dd465326%28v=vs.110%29.aspx) (one can COPY `Web.Debug.config.dist` and use it as template). `Web.Base.config` should not be modified with values specific only to the local environment.
+* `Web.Base.config` contains the default configuration required to run in a debugging mode. However, this configuration file does not include actual values specific to the different environments (like connection strings or GitHub authentication tokens, etc.) To provide these values the developer must create a `Web.Debug.config` file and use [web.config transformation file syntax](https://msdn.microsoft.com/en-us/library/dd465326%28v=vs.110%29.aspx) (one can COPY `Web.Debug.config.dist` and use it as template). `Web.Base.config` should not be modified with values specific only to the local environment.
 
 * `Web.Debug.config.dist` contains `Web.config file transformation` syntax for the database connection strings and some other values that are specific for the local environment.
 
